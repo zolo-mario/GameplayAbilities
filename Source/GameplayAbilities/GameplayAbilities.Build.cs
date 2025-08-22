@@ -17,23 +17,13 @@ namespace UnrealBuildTool.Rules
 					"Engine",
 					"GameplayTags",
 					"GameplayTasks",
-					"MovieScene",
-					"PhysicsCore",
-					"DataRegistry"
+					"PhysicsCore"
 				}
 				);
 
 			// Niagara support for gameplay cue notifies.
 			{
 				PrivateDependencyModuleNames.Add("Niagara");
-			}
-
-			if (Target.bBuildEditor == true)
-			{
-				PrivateDependencyModuleNames.Add("EditorFramework");
-				PrivateDependencyModuleNames.Add("UnrealEd");
-				PrivateDependencyModuleNames.Add("Slate");
-				PrivateDependencyModuleNames.Add("SequenceRecorder");
 			}
 
 			SetupGameplayDebuggerSupport(Target);

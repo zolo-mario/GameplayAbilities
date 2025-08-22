@@ -20,24 +20,11 @@
 			"Name" : "GameplayAbilities",
 			"Type" : "Runtime",
 			"LoadingPhase" : "PreDefault"
-		},
-		{
-			"Name" : "GameplayAbilitiesEditor",
-			"Type" : "UncookedOnly",
-			"LoadingPhase" : "PreDefault"
 		}
 	],
 	"Plugins": [
 		{
-			"Name": "GameplayTagsEditor",
-			"Enabled": true
-		},
-		{
 			"Name": "Niagara",
-			"Enabled": true
-		},
-		{
-			"Name": "DataRegistry",
 			"Enabled": true
 		}
 	]
